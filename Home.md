@@ -6,3 +6,5 @@ English:
 #### 3. rails s (rails s -p 3002)
 #### 4. bin/cable
 
+### ps: rails 4.2, ruby 2.2.3
+
